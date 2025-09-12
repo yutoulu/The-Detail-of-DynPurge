@@ -13,7 +13,7 @@ The results of SemanticKITTI dataset:
 
 sequence 00
 
-<img width="598" height="400" alt="web1" src="https://github.com/user-attachments/assets/8ad95fe5-876d-4b91-9e1f-1b808e5052d8" />
+<img width="100" height="200" alt="web1" src="https://github.com/user-attachments/assets/8ad95fe5-876d-4b91-9e1f-1b808e5052d8" />
 
 sequence 01
 
