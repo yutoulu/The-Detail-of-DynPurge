@@ -1,7 +1,7 @@
 # The-Detail-of-DynPurge
 Here, we will introduce the pseudo-code of the method "DynPurge" from the paper titled "DynPurge: Dynamic Point Removal via Spatiotemporal Distribution Range in Global-Scale LiDAR Maps," as well as its effectiveness in removing dynamic point clouds across different datasets. The validation was conducted on the following datasets: the SemanticKITTI dataset, the MCD dataset, and the Argoverse 2 dataset. It is worth noting that these datasets were collected using different LiDAR sensors: a Velodyne HDL-64E LiDAR sensor, a Livox MID-70 LiDAR sensor, and two VLP-32C LiDAR sensors, respectively.
 
-<![web0](https://github.com/user-attachments/assets/19f25227-98fd-4fec-9841-7a1ec376f27f) width="10">
+<img width="598" height="400" alt="web0" src="[https://github.com/user-attachments/assets/8ad95fe5-876d-4b91-9e1f-1b808e5052d8](https://github.com/user-attachments/assets/19f25227-98fd-4fec-9841-7a1ec376f27f)" />
 
 
 The pseudo-code of the algorithm:
