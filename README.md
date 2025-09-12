@@ -27,11 +27,11 @@ The results of MCD dataset:
 
 tuhh\_night\_08
 
-<img width="1140" height="1031" alt="web4" src="https://github.com/user-attachments/assets/74294016-8ff2-4bf9-a029-12836873b61f" />
+<img width="600" height="500" alt="web4" src="https://github.com/user-attachments/assets/74294016-8ff2-4bf9-a029-12836873b61f" />
 
 
 
 The results of Argoverse 2 dataset:
 
-<img width="1555" height="806" alt="web5" src="https://github.com/user-attachments/assets/e8a4f164-22fc-4ae2-b04f-57dcfed8647f" />
+<img width="700" height="400" alt="web5" src="https://github.com/user-attachments/assets/e8a4f164-22fc-4ae2-b04f-57dcfed8647f" />
 
